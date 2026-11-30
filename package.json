@@ -29,7 +29,7 @@
     "sharp": "0.35.5"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.65.1",
     "astro": "7.4.12",
     "yaml": "2.9.1"
